@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Operativo whatsapp - El Faro Bar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rock: {
+                            dark: '#0f172a', // Slate 900
+                            card: '#1e293b', // Slate 800
+                            accent: '#f59e0b', // Amber 500
+                            text: '#e2e8f0', // Slate 200
+                            mute: '#94a3b8', // Slate 400
+                            internal: '#334155' // Slate 700 for internal logic
+                        },
+                        whatsapp: {
+                            bg: '#0b141a',
+                            bubble: '#202c33',
+                            text: '#e9edef'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-rock-dark text-rock-text min-h-screen flex justify-center items-start py-8 px-4 sm:px-6">
+
+    <main class="w-full max-w-lg space-y-8">
+
+        <!-- HEADER -->
+        <header class="text-center space-y-2 border-b border-slate-700 pb-6">
+            <div class="flex justify-center mb-4">
+                <div class="h-16 w-16 bg-gradient-to-br from-amber-600 to-amber-400 rounded-full flex items-center justify-center shadow-lg shadow-amber-900/50">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">
+                Flujo completo de atención WhatsApp <br> <span class="text-rock-accent">El Faro Bar</span>
+            </h1>
+            <p class="text-rock-mute text-sm sm:text-base font-medium tracking-wide uppercase">
+                Humanizar primero. Vender después.
+            </p>
+        </header>
+
+        <!-- CONTEXTO DEL FLUJO -->
+        <section class="bg-rock-card p-5 rounded-xl border border-slate-700 shadow-sm relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1 h-full bg-blue-500"></div>
+            <div class="space-y-2 pl-2">
+                <h3 class="font-bold text-white text-lg">Contexto Obligatorio</h3>
+                <ul class="text-rock-mute text-sm space-y-2">
+                    <li class="flex items-start gap-2">
+                        <span class="text-blue-400 mt-1">•</span>
+                        Este flujo es mandatorio para <strong>todos</strong> los chats entrantes.
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-blue-400 mt-1">•</span>
+                        El primer paso es <strong>entender</strong> qué busca el cliente.
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-blue-400 mt-1">•</span>
+                        Prohibido responder por responder o enviar el menú de golpe.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- INICIO DEL CHAT -->
+        <div class="relative">
+            <div class="absolute -left-4 top-0 bottom-0 w-0.5 bg-slate-800 hidden sm:block"></div>
+            
+            <!-- MENSAJE 1 & 2: APERTURA Y ENGANCHE -->
+            <section class="space-y-6 mb-8">
+                <h2 class="text-xs font-bold text-rock-mute uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> Fase 1: Conexión
+                </h2>
+                
+                <div class="bg-whatsapp-bg rounded-2xl p-4 sm:p-6 shadow-2xl border border-slate-800 relative">
+                    <!-- Background Pattern -->
+                    <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\' fill=\'%23ffffff\' fill-opacity=\'1\' fill-rule=\'evenodd\'/%3E%3C/svg%3E');"></div>
+
+                    <div class="relative z-10 space-y-6">
+                        <!-- Header Chat -->
+                        <div class="flex items-center gap-3 mb-6 opacity-80 border-b border-slate-800 pb-2">
+                            <div class="h-8 w-8 rounded-full bg-rock-accent flex items-center justify-center">
+                                <span class="text-xs font-bold text-black">EF</span>
+                            </div>
+                            <span class="text-xs text-rock-mute">El Faro Bar (John)</span>
+                        </div>
+
+                        <!-- Mensaje 1 -->
+                        <div class="flex flex-col items-start w-full">
+                            <div class="bg-whatsapp-bubble text-whatsapp-text p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-md border-l-4 border-rock-accent max-w-[95%]">
+                                <p class="text-sm leading-relaxed whitespace-pre-line">Hey 🤘
+
+Soy John, bienvenido a El Faro Bar.
+
+Acá no solo vendemos pizza y cerveza…
+
+somos cultura rock, somos parche, somos estilo de vida.
+
+Qué bueno que nos escribas.</p>
+                                <span class="text-[10px] text-gray-500 block text-right mt-1">19:42</span>
+                            </div>
+                            <span class="text-[10px] text-rock-mute mt-1 ml-1 uppercase tracking-wide">Mensaje 1: Apertura</span>
+                        </div>
+
+                        <!-- Mensaje 2 -->
+                        <div class="flex flex-col items-start w-full">
+                            <div class="bg-whatsapp-bubble text-whatsapp-text p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-md max-w-[95%]">
+                                <p class="text-sm leading-relaxed">Cuéntame, ¿qué te trajo hoy por acá?</p>
+                                <span class="text-[10px] text-gray-500 block text-right mt-1">19:42</span>
+                            </div>
+                            <span class="text-[10px] text-rock-mute mt-1 ml-1 uppercase tracking-wide">Mensaje 2: Enganche</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MENSAJE 3: CLASIFICACIÓN (INTERNO) -->
+            <section class="mb-8 relative">
+                <div class="bg-rock-internal/50 border-2 border-dashed border-slate-600 p-6 rounded-xl">
+                    <div class="absolute -top-3 left-6 bg-slate-700 px-3 py-1 rounded text-xs font-bold text-white uppercase tracking-wider">
+                        🧠 Proceso Mental (Interno)
+                    </div>
+                    
+                    <h4 class="text-white font-bold mb-3 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-rock-accent" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                        </svg>
+                        STOP: Clasificación de Intención
+                    </h4>
+                    
+                    <p class="text-sm text-gray-300 mb-4">
+                        El cliente responde. <strong class="text-red-400">NO envíes menús ni listas.</strong> Interpreta su respuesta y clasifícalo mentalmente en una de estas categorías:
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-2">
+                        <div class="bg-slate-800 p-2 rounded text-center border border-slate-600">
+                            <span class="text-2xl block mb-1">🍕</span>
+                            <span class="text-xs font-bold text-gray-300">Comida</span>
+                        </div>
+                        <div class="bg-slate-800 p-2 rounded text-center border border-slate-600">
+                            <span class="text-2xl block mb-1">🎟️</span>
+                            <span class="text-xs font-bold text-gray-300">Promo</span>
+                        </div>
+                        <div class="bg-slate-800 p-2 rounded text-center border border-slate-600">
+                            <span class="text-2xl block mb-1">🎸</span>
+                            <span class="text-xs font-bold text-gray-300">Conciertos</span>
+                        </div>
+                        <div class="bg-slate-800 p-2 rounded text-center border border-slate-600">
+                            <span class="text-2xl block mb-1">ℹ️</span>
+                            <span class="text-xs font-bold text-gray-300">Info General</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MENSAJE 4: REFLEJO HUMANO -->
+            <section class="space-y-6 mb-8">
+                <h2 class="text-xs font-bold text-rock-mute uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span> Fase 2: Reflejo & Empatía
+                </h2>
+
+                <div class="space-y-4">
+                    <!-- Caso 1: Pizza -->
+                    <div class="bg-whatsapp-bg p-4 rounded-xl border border-slate-800 opacity-90">
+                        <p class="text-[10px] text-rock-mute mb-2 uppercase font-bold text-rock-accent">Si menciona comida/pizza:</p>
+                        <div class="bg-whatsapp-bubble text-whatsapp-text p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-md w-fit">
+                            <p class="text-sm">Brutal 🍕 esa promo está dando de qué hablar…</p>
+                        </div>
+                    </div>
+
+                    <!-- Caso 2: Conciertos -->
+                    <div class="bg-whatsapp-bg p-4 rounded-xl border border-slate-800 opacity-90">
+                        <p class="text-[10px] text-rock-mute mb-2 uppercase font-bold text-rock-accent">Si menciona eventos/música:</p>
+                        <div class="bg-whatsapp-bubble text-whatsapp-text p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-md w-fit">
+                            <p class="text-sm">Uff 🤘 estos días el ambiente ha estado bien arriba…</p>
+                        </div>
+                    </div>
+
+                    <!-- Caso 3: Indeciso -->
+                    <div class="bg-whatsapp-bg p-4 rounded-xl border border-slate-800 opacity-90">
+                        <p class="text-[10px] text-rock-mute mb-2 uppercase font-bold text-rock-accent">Si está indeciso / "mirando":</p>
+                        <div class="bg-whatsapp-bubble text-whatsapp-text p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-md w-fit">
+                            <p class="text-sm">Tranquilo, acá siempre hay algo pasando…</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MENSAJE 5: ORIENTACIÓN SIN VENTA -->
+            <section class="space-y-6 mb-8">
+                <h2 class="text-xs font-bold text-rock-mute uppercase tracking-widest mb-4 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span> Fase 3: Orientación (Sin Presión)
+                </h2>
+
+                <div class="bg-whatsapp-bg rounded-2xl p-4 sm:p-6 shadow-xl border border-slate-800">
+                    <p class="text-xs text-gray-400 mb-4 italic">El objetivo es vender la experiencia, no forzar la compra inmediata.</p>
+                    
+                    <div class="bg-whatsapp-bubble text-whatsapp-text p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-md border-l-2 border-blue-500 mb-2 max-w-[95%]">
+                        <p class="text-sm">Aparte de las pizzas, tenemos unas cervezas artesanales que combinan perfecto con el rock clásico que ponemos hoy.</p>
+                    </div>
+                    <div class="bg-whatsapp-bubble text-whatsapp-text p-3 rounded-tr-xl rounded-br-xl rounded-bl-xl shadow-md border-l-2 border-blue-500 max-w-[95%]">
+                        <p class="text-sm">Si te animas a caer, te aseguro buena música y cero estrés.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- REGLAS OBLIGATORIAS -->
+        <section class="space-y-4 border-t border-slate-800 pt-8">
+            <h3 class="text-lg font-bold text-white mb-4">Reglas Obligatorias del Chatero</h3>
+            <ul class="space-y-3">
+                <li class="flex items-center gap-3 bg-rock-card p-3 rounded-lg border border-slate-700">
+                    <span class="text-red-500 text-xl">🚫</span>
+                    <span class="text-sm text-gray-300">Nunca sonar como bot (prohibido copiar/pegar sin adaptar).</span>
+                </li>
+                <li class="flex items-center gap-3 bg-rock-card p-3 rounded-lg border border-slate-700">
+                    <span class="text-red-500 text-xl">🛑</span>
+                    <span class="text-sm text-gray-300">Nunca vender antes de entender la vibra del cliente.</span>
+                </li>
+                <li class="flex items-center gap-3 bg-rock-card p-3 rounded-lg border border-slate-700">
+                    <span class="text-green-500 text-xl">💬</span>
+                    <span class="text-sm text-gray-300">Un mensaje por respuesta (evita el spam).</span>
+                </li>
+                <li class="flex items-center gap-3 bg-rock-card p-3 rounded-lg border border-slate-700">
+                    <span class="text-green-500 text-xl">🗣️</span>
+                    <span class="text-sm text-gray-300">Conversar, no recitar un guion.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- NOTA ESTRATÉGICA FINAL -->
+        <section class="mt-8 bg-gradient-to-r from-slate-800 to-slate-900 border border-rock-accent/50 rounded-xl p-6 text-center">
+            <div class="mb-3 flex justify-center">
+                <div class="bg-rock-accent/20 p-2 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-rock-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+            </div>
+            <h4 class="text-rock-accent font-bold uppercase text-sm tracking-wider mb-2">Punto de Control</h4>
+            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                A partir de este punto se activan los flujos específicos de venta y cierre (Menu Digital, Pasarela, Reservas). <br>
+                <span class="text-white font-medium">El desarrollo completo de estos flujos se trabaja como un entregable adicional.</span>
+            </p>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="mt-12 text-center border-t border-slate-800 pt-6">
+            <p class="text-xs text-slate-600">© El Faro Bar - Documentación Interna Operativa v2.0</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
